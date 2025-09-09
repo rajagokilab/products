@@ -1,7 +1,7 @@
 import React from "react";
 import { Routes, Route, Link } from "react-router-dom";
-import Home from "./pages/Home";
-import UserProfile from "./pages/UserProfile";
+import ProductList from "./pages/ProductList";
+import ProductDetails from "./pages/ProductDetails";
 
 export default function App() {
   return (
@@ -11,8 +11,8 @@ export default function App() {
       </nav>
       <main className="main">
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/user/:id" element={<UserProfile />} />
+          <Route path="/" element={<ProductList />} />
+          <Route path="/product/:id" element={<ProductDetails />} />
         </Routes>
       </main>
     </div>
