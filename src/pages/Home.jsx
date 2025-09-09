@@ -3,11 +3,8 @@ import React from "react";
 export default function Home() {
   return (
     <div>
-      <h2>Welcome to My Portfolio</h2>
-      <p>
-        A showcase of my skills, projects, and passion for web development.
-      </p>
-      <button>View My Work</button>
+      <h2>Welcome to Home Page</h2>
+      <p>This is the landing page of the app.</p>
     </div>
   );
 }
